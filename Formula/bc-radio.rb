@@ -11,7 +11,7 @@ class BcRadio < Formula
 
   if Hardware::CPU.intel?
     url "https://github.com/ali5ter/bc-radio/releases/download/v1.9.0/bc-radio_darwin_amd64.tar.gz"
-    sha256 "d23c63599ecff4884fac28701866114dc19632ca8b62c69e802f7cbd6708c0a1"
+    sha256 "6d2f0be23cede17604dfcd110db1708e0d99867723b1a82a86ca1d78fbd66383"
 
     define_method(:install) do
       bin.install "bc-radio"
@@ -19,7 +19,7 @@ class BcRadio < Formula
   end
   if Hardware::CPU.arm?
     url "https://github.com/ali5ter/bc-radio/releases/download/v1.9.0/bc-radio_darwin_arm64.tar.gz"
-    sha256 "a35ef77eb91aa0d5c8b80ed04d9cda70e8859a506457791d30cb5309562281a8"
+    sha256 "679fd04326dff36bed4a593ea41c5a6043cec09fee36fc84e93201817828828a"
 
     define_method(:install) do
       bin.install "bc-radio"
