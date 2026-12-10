@@ -5,21 +5,21 @@
 class BcRadio < Formula
   desc "A local-first terminal radio for the bands you follow on Bandcamp"
   homepage "https://github.com/ali5ter/bc-radio"
-  version "1.7.0"
+  version "1.8.0"
   license "MIT"
   depends_on :macos
 
   if Hardware::CPU.intel?
-    url "https://github.com/ali5ter/bc-radio/releases/download/v1.7.0/bc-radio_darwin_amd64.tar.gz"
-    sha256 "5fb6fd43b10f986ad51dc662394a4aa1958c5f74aef73b0f0565e5c798b57555"
+    url "https://github.com/ali5ter/bc-radio/releases/download/v1.8.0/bc-radio_darwin_amd64.tar.gz"
+    sha256 "74690eb624110c25f54e725cf72aeefc07b3d2442f4e21e4f0d0adee520ce801"
 
     define_method(:install) do
       bin.install "bc-radio"
     end
   end
   if Hardware::CPU.arm?
-    url "https://github.com/ali5ter/bc-radio/releases/download/v1.7.0/bc-radio_darwin_arm64.tar.gz"
-    sha256 "bdf2fd9fe735a42223ed1fca36aeadc6b66db5a10230cd9cdaa50ae326669a73"
+    url "https://github.com/ali5ter/bc-radio/releases/download/v1.8.0/bc-radio_darwin_arm64.tar.gz"
+    sha256 "4054c498c451b5f89c4d80ab10b78b06bb8caf810472425de0498cb23151d97f"
 
     define_method(:install) do
       bin.install "bc-radio"
